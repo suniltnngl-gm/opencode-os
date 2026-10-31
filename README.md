@@ -1,10 +1,10 @@
 # OpenCode OS v0.1
 
-> A developer workstation standard combining Git version control, Windows File History versioning, and automated exclusion management.
+> Anomaly Innovations workstation standard combining Git version control, Windows File History versioning, and automated exclusion management.
 
 ## Scope
 
-This project implements the six frozen commands and v0.1 acceptance criteria for the OpenCode OS personal GitOps workstation standard.
+This project implements the six frozen commands and v0.1 acceptance criteria for the OpenCode OS GitOps workstation standard, maintained by Anomaly Innovations.
 
 ## Six Frozen Commands
 
@@ -32,4 +32,4 @@ This project implements the six frozen commands and v0.1 acceptance criteria for
 
 ## Status
 
-Scaffold complete. Sprint 1 acceptance tests pending. File History restore-path verification passed for one specific archived source-file version on 2026-10-30; broader recoverability remains unverified. See AGENTS.md and `../OPENCODE-OS-RECOVERY-VERIFY-1-ADDENDUM.md` for scope and evidence.
+Scaffold complete. Sprint 1 acceptance tests pending. File History restore-path verification passed for one specific archived source-file version on 2026-10-30; broader recoverability remains unverified. See AGENTS.md and `../other/OPENCODE-OS-RECOVERY-VERIFY-1-ADDENDUM.md` for scope and evidence.

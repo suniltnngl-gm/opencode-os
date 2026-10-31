@@ -2,7 +2,7 @@
   "name": "opencode-os",
   "version": "0.1.0",
   "private": true,
-  "description": "OpenCode OS v0.1 — bootstrap, diagnostics, repair, provider and memory subsystems",
+  "description": "OpenCode OS v0.1 — Anomaly Innovations workstation standard: bootstrap, diagnostics, repair, provider and memory subsystems",
   "scripts": {
     "bootstrap": "tsx cli/bootstrap.ts",
     "doctor": "tsx cli/doctor.ts",
@@ -18,5 +18,10 @@
   },
   "engines": {
     "node": ">=22"
+  },
+  "author": "Anomaly Innovations (project maintainer)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/suniltnngl-gm/opencode-os.git"
   }
 }

@@ -1,5 +1,7 @@
 # AGENTS.md — opencode-os v0.1
 
+> Maintained by Anomaly Innovations. Technical governance per this document.
+
 ## Bootstrap
 
 **Status: VERIFIED** — all acceptance tests pass.
@@ -119,3 +121,12 @@ not a prerequisite.
 | Git | committed history | Initialized; baseline `2aebcd7f9d1f45515981d835b6a71c2bf97261da` on `master` |
 | File History | uncommitted working files | One archived `cli/doctor.ts` version restored and matched to Git; broader recovery unverified |
 | E: drive store | local backup store | Actual archive path accessible; `opencode-os` source files present; one-file restore verified |
+
+## Runtime Tooling
+
+| Tool | Version Manager | Notes |
+|------|----------------|-------|
+| Node.js | fnm (Fast Node Manager) | `fnm use` / `fnm install` per project `.node-version` or `.nvmrc` |
+| Python | uv | `uv python install` / `uv venv`; fast, single-binary Python manager |
+
+Both fnm and uv are installed and available in the development environment. Node.js >= 22 is required (per `package.json` engines); Python 3.11+ recommended for any Python-based tooling.

@@ -8,10 +8,23 @@ export interface EnvironmentCheck {
 }
 
 export interface WorkspaceManifest {
-  version: "0.1";
+  version: string;
   bootstrapDate: string;
   directories: string[];
   checks: EnvironmentCheck[];
+}
+
+function readPackageVersion(workingDir: string): string {
+  const pkgPath = path.join(workingDir, "package.json");
+  if (fs.existsSync(pkgPath)) {
+    try {
+      const pkg = JSON.parse(fs.readFileSync(pkgPath, "utf8"));
+      if (typeof pkg.version === "string") return pkg.version;
+    } catch {
+      // fall through to default
+    }
+  }
+  return "0.1.0";
 }
 
 export interface BootstrapResult {
@@ -19,7 +32,7 @@ export interface BootstrapResult {
   manifest: WorkspaceManifest;
 }
 
-const DEFAULT_DIRS = [".ai", ".ai/workspace", ".ai/health"];
+const DEFAULT_DIRS = [".ai", ".ai/workspace", ".ai/health", ".ai/providers"];
 const WORKSPACE_MANIFEST_FILE = ".ai/workspace.json";
 const HEALTH_REPORT_FILE = ".ai/health/health.json";
 
@@ -50,6 +63,7 @@ export function bootstrapWorkspace(workingDir: string): BootstrapResult {
   // 2. Load existing manifest or create new one.
   const manifestPath = path.join(workingDir, WORKSPACE_MANIFEST_FILE);
   let manifest: WorkspaceManifest;
+  const pkgVersion = readPackageVersion(workingDir);
 
   if (fs.existsSync(manifestPath)) {
     // Preserve existing manifest — never overwrite user settings.
@@ -57,7 +71,7 @@ export function bootstrapWorkspace(workingDir: string): BootstrapResult {
   } else {
     const checks = runEnvironmentChecks(workingDir, aiDir);
     manifest = {
-      version: "0.1",
+      version: pkgVersion,
       bootstrapDate: new Date().toISOString(),
       directories: DEFAULT_DIRS,
       checks,
@@ -70,7 +84,7 @@ export function bootstrapWorkspace(workingDir: string): BootstrapResult {
   const healthPath = path.join(workingDir, HEALTH_REPORT_FILE);
   if (!fs.existsSync(healthPath)) {
     const healthReport = {
-      version: "0.1",
+      version: pkgVersion,
       generatedAt: new Date().toISOString(),
       checks: manifest.checks,
     };
