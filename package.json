@@ -16,6 +16,9 @@
     "tsx": "^4",
     "vitest": "^1"
   },
+  "dependencies": {
+    "dotenv": "^16.4.0"
+  },
   "engines": {
     "node": ">=22"
   },
