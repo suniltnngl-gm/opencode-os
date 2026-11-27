@@ -1,0 +1,123 @@
+{
+  "schema": "ocos-headless-003-implementation-1",
+  "work_id": "OCOS-HEADLESS-003",
+  "version": "0.1.0",
+  "date": "2026-11-03",
+  "status": "IMPLEMENTED_PENDING_INDEPENDENT_VERIFICATION",
+  "authorization": {
+    "todo_id": "79801284-7136-46be-bf01-d0712e1d1cc5",
+    "scope": "implement:ocos-headless-003-session-aware-coordinator",
+    "status": "granted",
+    "task_id": "a0c75052-4387-53d4-b2dc-04f1a770308d",
+    "attempt_id": "fc82c12d-a80b-4eff-ad19-37e2a8227940",
+    "logical_session_id": "63ecc3e8-5ca6-5c44-826b-e86590aeb707",
+    "snapshot_id": "5d1b048f-c296-4ba7-b505-2e19315c324e",
+    "checkpoint_id": "9a44e311-e0ed-4cf5-8e97-e7ed1b223376"
+  },
+  "design": {
+    "purpose": "Reusable coordinator adapter connecting completed OpenCode v0.2.4 runs to existing AETHER Task Tracking and Session Manager services.",
+    "identity_separation": [
+      "Todo is operator intent and authorization.",
+      "Task is a stable execution unit derived from Todo.",
+      "Attempt is one completed run.",
+      "Logical Session is provider-independent AETHER context.",
+      "Native Session is a provider/CLI-specific child identity.",
+      "Run ID identifies one concrete OpenCode execution.",
+      "Evidence is separately path-referenced and SHA-256 verified."
+    ],
+    "existing_aether_services_reused": [
+      "TodoHelper",
+      "TaskTracker",
+      "SessionManager",
+      "ContinuityStore",
+      "RecoveryCoordinator"
+    ],
+    "aether_foundation_source_modified": false,
+    "prior_headless_versions_modified": false
+  },
+  "artifacts": [
+    "README.md",
+    "config.json",
+    "ocosctl.py",
+    "ocos_coordinator/__init__.py",
+    "ocos_coordinator/session_coordinator.py",
+    "docs/WORKFLOW.md",
+    "schemas/coordinator-run-record.schema.json",
+    "tests/test_session_coordinator.py",
+    "tracking/synthetic-tests.txt",
+    "tracking/live-v024-validation.json",
+    "tracking/static-validation.txt",
+    "tracking/cli-help.txt",
+    "tracking/json-parse.txt"
+  ],
+  "verification": {
+    "synthetic_tests": {
+      "command": "python -m unittest discover -s tests -v",
+      "passed": 8,
+      "failed": 0,
+      "result": "PASS"
+    },
+    "compileall": "PASS",
+    "cli_help_and_command_registration": "PASS",
+    "config_and_schema_json_syntax": "PASS",
+    "json_schema_semantic_validation": "NOT_RUN; jsonschema package unavailable",
+    "live_v024_evidence_validation": {
+      "result": "PASS_READ_ONLY",
+      "run_id": "20261103-122758-842",
+      "native_session_id": "ses_e5fcc6c34ffefGLvk7Quw3TaW9",
+      "provider": "console-openrouter",
+      "cli": "opencode-cli",
+      "model": "console-openrouter/openrouter/free",
+      "stdout_sha256": "d6798ce668d3a3a5046eb8343b4fd8e963fb06a5f463e001404576fb7f5f9b40",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "evidence_file": "tracking/live-v024-validation.json"
+    }
+  },
+  "policy": {
+    "execution_enabled": false,
+    "automatic_retry": false,
+    "automatic_prompt_replay": false,
+    "automatic_provider_fallback": false,
+    "automatic_model_switch": false,
+    "automatic_warming": false,
+    "native_session_continuation": false,
+    "permission_bypass": false,
+    "workspace_write_enablement": false,
+    "global_database_access": false,
+    "global_config_mutation": false,
+    "credential_export": false,
+    "global_session_migration": false,
+    "ollama_cloud_route": "EXCLUDED_BY_OPERATOR"
+  },
+  "non_conflation": {
+    "live_probe_run_ingested_into_implementation_task": false,
+    "reason": "The successful v0.2.4 diagnostic probe is separate from the OCOS-003 implementation attempt and must not be misattributed.",
+    "native_session_attached_to_implementation_logical_session": false,
+    "native_continuation_executed": false
+  },
+  "prestate_backup": {
+    "path": "aether-foundation/backups/pre-OCOS-HEADLESS-003-20261103",
+    "database_bytes": 102400,
+    "database_sha256": "5318c15cbefbb15e09ba1915e8da57e0545b3295b10f69b2f2b7783aa62ac1a8",
+    "sqlite_integrity": "ok",
+    "event_count": 62,
+    "method": "SQLite online backup API from read-only source connection"
+  },
+  "aether_ledger": {
+    "event_count_before": 62,
+    "event_count_after_initial_tracking": 69,
+    "event_count_after_final_checkpoint": 71,
+    "hash_chain_valid": true,
+    "sqlite_integrity": "ok",
+    "todo_status": "ready",
+    "task_status_at_checkpoint": "running",
+    "logical_session_status": "active"
+  },
+  "limitations": [
+    "No live completed run was ingested into the OCOS-003 implementation Task.",
+    "No live native-session continuation was attempted.",
+    "The continuation probe is supplied by an adapter and is an evidence input, not a cryptographic attestation.",
+    "JSON Schema syntax was parsed, but semantic validation was not run because the jsonschema package is not installed.",
+    "The full AETHER Foundation test suite was not rerun; OCOS-003 tests exercise its public service APIs using temporary SQLite databases."
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "ocos-headless-003-verification-1",
+  "work_id": "OCOS-HEADLESS-003",
+  "date": "2026-11-03",
+  "status": "VERIFIED_WITH_DOCUMENTED_LIMITATIONS",
+  "aether_tracking": {
+    "todo_id": "79801284-7136-46be-bf01-d0712e1d1cc5",
+    "todo_status": "ready",
+    "authorization_scope": "implement:ocos-headless-003-session-aware-coordinator",
+    "task_id": "a0c75052-4387-53d4-b2dc-04f1a770308d",
+    "task_status": "verified",
+    "attempt_id": "fc82c12d-a80b-4eff-ad19-37e2a8227940",
+    "attempt_status": "succeeded",
+    "attempt_exit_code": 0,
+    "attempt_verification": "passed",
+    "verification_actor": {
+      "kind": "system",
+      "id": "ocos-headless-003-local-verifier"
+    },
+    "verification_event_id": "b0c5c50e-01b2-492c-a09f-52b2a6492756",
+    "logical_session_id": "63ecc3e8-5ca6-5c44-826b-e86590aeb707",
+    "logical_session_status": "active",
+    "latest_snapshot_id": "5d1b048f-c296-4ba7-b505-2e19315c324e",
+    "latest_checkpoint_id": "9a44e311-e0ed-4cf5-8e97-e7ed1b223376",
+    "native_session_attached_to_implementation_session": false
+  },
+  "continuity": {
+    "database": "../.aether/state/aether.db",
+    "event_count_before": 62,
+    "event_count_after": 73,
+    "hash_chain_valid": true,
+    "last_event_hash": "eb5aad450d563cf220727ff4c7150d6df0a6e99b8ba7f004bb0ffc931b3be81c",
+    "sqlite_integrity": "ok"
+  },
+  "prestate_backup": {
+    "path": "aether-foundation/backups/pre-OCOS-HEADLESS-003-20261103",
+    "database_bytes": 102400,
+    "database_sha256": "5318c15cbefbb15e09ba1915e8da57e0545b3295b10f69b2f2b7783aa62ac1a8",
+    "sqlite_integrity": "ok",
+    "event_count": 62,
+    "source_mutated": false
+  },
+  "verification_results": {
+    "synthetic_tests": {
+      "passed": 8,
+      "failed": 0,
+      "result": "PASS",
+      "evidence": "tracking/synthetic-tests.txt"
+    },
+    "python_compileall": {
+      "result": "PASS",
+      "evidence": "tracking/static-validation.txt"
+    },
+    "cli_help_and_command_registration": {
+      "result": "PASS",
+      "evidence": "tracking/cli-help.txt"
+    },
+    "config_and_schema_json_syntax": {
+      "result": "PASS",
+      "evidence": "tracking/json-parse.txt"
+    },
+    "json_schema_semantic_validation": "NOT_RUN; jsonschema package unavailable",
+    "live_v024_evidence_validator": {
+      "result": "PASS_READ_ONLY",
+      "run_id": "20261103-122758-842",
+      "native_session_id": "ses_e5fcc6c34ffefGLvk7Quw3TaW9",
+      "provider": "console-openrouter",
+      "cli": "opencode-cli",
+      "model": "console-openrouter/openrouter/free",
+      "stdout_sha256": "d6798ce668d3a3a5046eb8343b4fd8e963fb06a5f463e001404576fb7f5f9b40",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "evidence": "tracking/live-v024-validation.json"
+    }
+  },
+  "scope_disposition": {
+    "ocos_003_source_created_in_isolated_subdirectory": true,
+    "aether_foundation_source_modified": false,
+    "v021_v022_v023_v024_baselines_modified": false,
+    "global_opencode_config_modified": false,
+    "global_opencode_database_modified": false,
+    "global_native_sessions_migrated": false,
+    "live_probe_run_ingested_into_implementation_task": false,
+    "native_session_continuation_executed": false,
+    "provider_request_sent_during_ocos003_build": false,
+    "workspace_write_enabled": false,
+    "ollama_cloud_used": false
+  },
+  "artifact_manifest": {
+    "path": "MANIFEST.sha256",
+    "entries": 20,
+    "verified": 20,
+    "failures": 0,
+    "self_hash_excluded": true
+  },
+  "limitations": [
+    "The live v0.2.4 run was validated read-only but intentionally not ingested into the OCOS-003 implementation Task because it was a separate diagnostic probe.",
+    "No live native-session continuation was executed; continuation candidate behavior was tested synthetically.",
+    "The native-session probe is an adapter-supplied observation and is not cryptographically attested by this coordinator.",
+    "JSON Schema semantic validation was not run; JSON syntax parsing passed.",
+    "The full AETHER Foundation suite was not rerun; OCOS-003 tests used temporary SQLite databases and the existing AETHER public service APIs."
+  ],
+  "policy": {
+    "automatic_retry": false,
+    "automatic_prompt_replay": false,
+    "automatic_provider_fallback": false,
+    "automatic_model_switch": false,
+    "automatic_warming": false,
+    "native_continuation": false,
+    "permission_bypass": false,
+    "credential_export": false,
+    "global_database_access": false,
+    "global_config_mutation": false,
+    "workspace_write_enablement": false,
+    "ollama_cloud_route": "EXCLUDED_BY_OPERATOR"
+  }
+}

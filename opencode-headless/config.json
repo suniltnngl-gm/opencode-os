@@ -1,0 +1,11 @@
+{
+  "OpenCodeCommand": "opencode",
+  "WorkingDirectory": "..",
+  "OutputRoot": "runs",
+  "ContinueSession": true,
+  "RecoveryEnabled": true,
+  "PythonCommand": "python",
+  "OpenCodeDataDirectory": "",
+  "OpenCodeDebugLog": "",
+  "MinimumObservationSeconds": 300
+}

@@ -1,0 +1,13 @@
+{
+  "OpenCodeCommand": "opencode",
+  "WorkingDirectory": "C:\\Users\\Public\\projects\\opencode-os",
+  "OpenCodeConfigPath": "C:\\Users\\sunilkr.DESKTOP-0AM7VDP\\WFH\\opencode-headless\\ocos-headless-004\\opencode.readonly-list-only.json",
+  "ProfileRoot": "runs-v0.2.4-profile",
+  "OutputRoot": "runs-v0.2.4\\OCOS-HEADLESS-004",
+  "ExecutionMode": "Standalone",
+  "Model": "console-openrouter/openrouter/free",
+  "Agent": "ocos-readonly-audit",
+  "PreflightTimeoutSeconds": 20,
+  "HardTimeoutSeconds": 90,
+  "CancellationGraceSeconds": 5
+}

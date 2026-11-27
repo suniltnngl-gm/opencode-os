@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opencode-os.dev/schemas/configuration.schema.json",
+  "title": "OpenCode OS Configuration Envelope",
+  "description": "Draft OS-001 envelope for portable, independently managed configuration documents. Domain-specific setting schemas must be applied in addition to this envelope.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schemaVersion",
+    "metadata",
+    "settings"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "https://opencode-os.dev/schemas/configuration.schema.json"
+    },
+    "schemaVersion": {
+      "const": "1.0.0",
+      "description": "Version of the configuration-envelope contract, not the profile document."
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "version",
+        "owner",
+        "scope"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "version": {
+          "$ref": "#/$defs/semver",
+          "description": "Semantic version of this profile document."
+        },
+        "owner": {
+          "type": "string",
+          "enum": [
+            "system",
+            "user",
+            "project"
+          ],
+          "description": "Accountable owner; this value is not an authorization grant."
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "default",
+            "user",
+            "environment",
+            "opencode-os",
+            "project",
+            "invocation"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 2048
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "settings": {
+      "type": "object",
+      "description": "Setting values are structurally validated here. Apply the relevant subsystem or adapter schema to validate setting names and domain-specific constraints.",
+      "additionalProperties": {
+        "$ref": "#/$defs/settingValue"
+      }
+    }
+  },
+  "$defs": {
+    "semver": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$"
+    },
+    "secretReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "$secretRef"
+      ],
+      "properties": {
+        "$secretRef": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]{0,127}$",
+          "description": "Logical secret name. Resolve from OPENCODE_OS_SECRET_<NAME> or an explicitly configured credential-store adapter."
+        }
+      }
+    },
+    "settingValue": {
+      "anyOf": [
+        {
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "null"
+          ]
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/settingValue"
+          }
+        },
+        {
+          "type": "object",
+          "not": {
+            "required": [
+              "$secretRef"
+            ],
+            "properties": {
+              "$secretRef": {}
+            }
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/settingValue"
+          }
+        },
+        {
+          "$ref": "#/$defs/secretReference"
+        }
+      ]
+    }
+  }
+}

@@ -1,5 +1,40 @@
+# Opencode OS — Node.js project
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Dependencies
 node_modules/
 .ai/
+.pnp/
+.pnp.js
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+
+# Build
 dist/
 coverage/
-*.log
+
+# Temp
+*.tmp
+*.temp
+
+# Runtime run artifacts
+opencode-headless/runs-*
+*.db-wal
+*.db-shm
+opencode-headless/aether-foundation/
+opencode-headless/.aether/

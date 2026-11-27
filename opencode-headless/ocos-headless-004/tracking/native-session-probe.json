@@ -1,0 +1,33 @@
+{
+  "schema": "ocos-headless-004-native-session-probe-1",
+  "work_id": "OCOS-HEADLESS-004",
+  "native_probe": {
+    "native_session_id": "ses_e5f97ea6affeoZX4MQFwAEKUQV",
+    "provider": "console-openrouter",
+    "cli": "opencode-cli",
+    "model": "console-openrouter/openrouter/free",
+    "working_directory": "C:\\Users\\Public\\projects\\opencode-os",
+    "database_path": "C:\\Users\\sunilkr.DESKTOP-0AM7VDP\\WFH\\opencode-headless\\runs-v0.2.4-profile\\data\\opencode\\opencode.db",
+    "available": true,
+    "checked_at": "2026-11-03T08:01:03.1572594+00:00",
+    "probe_run_id": "20261103-133044-497",
+    "probe_mode": "session-list-preflight-only",
+    "prompt_sent": false
+  },
+  "continuation_assessment": {
+    "disposition": "CONTINUATION_CANDIDATE_REQUIRES_OPERATOR_APPROVAL",
+    "execution_authorized": false,
+    "execution_performed": false,
+    "task_id": "1318fdb2-52ae-56ef-9453-195cf873ac6c",
+    "logical_session_id": "3eaee5fa-69f0-50b9-91bb-90425d816ede",
+    "native_session_id": "ses_e5f97ea6affeoZX4MQFwAEKUQV",
+    "provider": "console-openrouter",
+    "cli": "opencode-cli",
+    "model": "console-openrouter/openrouter/free",
+    "working_directory": "C:\\Users\\Public\\projects\\opencode-os",
+    "probe_database_path": "C:\\Users\\sunilkr.DESKTOP-0AM7VDP\\WFH\\opencode-headless\\runs-v0.2.4-profile\\data\\opencode\\opencode.db",
+    "probe_checked_at": "2026-11-03T08:01:03.1572594+00:00"
+  },
+  "continuation_executed": false,
+  "operator_approval_present": false
+}

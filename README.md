@@ -33,3 +33,12 @@ This project implements the six frozen commands and v0.1 acceptance criteria for
 ## Status
 
 Scaffold complete. Sprint 1 acceptance tests pending. File History restore-path verification passed for one specific archived source-file version on 2026-10-30; broader recoverability remains unverified. See AGENTS.md and `../other/OPENCODE-OS-RECOVERY-VERIFY-1-ADDENDUM.md` for scope and evidence.
+
+## Design Proposals
+
+The following is a non-binding architecture proposal and does not alter the six frozen v0.1 commands or their acceptance criteria:
+
+- [OS-001 — Portable Configuration and Customization Contract](docs/OS-001-Config-Contract.md)
+- [OS-001 configuration envelope schema (Draft 2020-12)](config/schemas/configuration.schema.json)
+
+These artifacts define a proposed future configuration layer. They are not consumed by the current runtime and do not authorize implementation.

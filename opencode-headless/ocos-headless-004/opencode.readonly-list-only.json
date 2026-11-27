@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [],
+  "mcp": {
+    "servers": {
+      "colab": { "enabled": false },
+      "opencode_console": { "enabled": false }
+    }
+  },
+  "model": "console-openrouter/openrouter/free",
+  "agent": {
+    "ocos-readonly-audit": {
+      "description": "Immediate-child inventory only; no recursive search.",
+      "mode": "primary",
+      "prompt": "Use only the list tool to inventory the immediate children of the current working directory. Do not use glob. Report file and directory names and whether a .git entry is visible at the root. Do not recurse, read file contents, inspect secrets, execute shell commands, call MCP/network/browser tools, or modify state. Report unavailable fields as NOT_OBSERVED.",
+      "tools": {
+        "*": false,
+        "list": true,
+        "glob": false
+      }
+    }
+  }
+}

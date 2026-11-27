@@ -1,0 +1,21 @@
+{
+  "schema": "ocos-headless-004-implementation-1",
+  "work_id": "OCOS-HEADLESS-004",
+  "status": "IMPLEMENTED_PARTIAL",
+  "todo_id": "986dbd96-691c-479c-adf9-65f5a2870216",
+  "task_id": "1318fdb2-52ae-56ef-9453-195cf873ac6c",
+  "attempt_id": "6958eb79-2f45-5b19-a519-a5a477bb5e4d",
+  "logical_session_id": "3eaee5fa-69f0-50b9-91bb-90425d816ede",
+  "live_run_id": "20261103-132521-387",
+  "native_session_id": "ses_e5f97ea6affeoZX4MQFwAEKUQV",
+  "execution_result": "SUCCEEDED",
+  "task_verification": "FAILED_SCOPE_CONFORMANCE",
+  "corrective_policy": "LIST_ONLY_GLOB_DENIED",
+  "recovery_disposition": "OPERATOR_DECISION_REQUIRED",
+  "next_action": "Provide and verify an isolated non-recursive directory-listing custom tool; obtain new operator authorization before another live request.",
+  "retry_attempt_id": "73eec9a1-4718-438d-811b-6007a8883f4f",
+  "retry_run_id": "20261103-135340-281",
+  "retry_native_session_id": "ses_e5f7de219ffeJfHizoMWWJmjpF",
+  "retry_execution_result": "SUCCEEDED",
+  "retry_task_verification": "INCONCLUSIVE_TOOL_UNAVAILABLE"
+}

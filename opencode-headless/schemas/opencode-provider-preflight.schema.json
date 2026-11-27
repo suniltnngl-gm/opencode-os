@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aether.local/schemas/opencode-provider-preflight.schema.json",
+  "title": "OpenCode Provider Preflight Record",
+  "type": "object",
+  "required": ["Schema", "RecordedAtUtc", "ExecutionMode", "Assessment", "AuthInventory", "Checks"],
+  "properties": {
+    "Schema": { "const": "opencode-provider-preflight-record-1" },
+    "RecordedAtUtc": { "type": "string", "format": "date-time" },
+    "ExecutionMode": { "enum": ["BackgroundService", "Standalone"] },
+    "Assessment": {
+      "type": "object",
+      "required": ["Schema", "CanProceed", "ModelStatus", "AgentStatus", "AuthProviderStatus", "ProviderAcceptance", "GuardrailAcceptance", "CredentialValidity", "Blockers", "Warnings"],
+      "properties": {
+        "Schema": { "const": "opencode-provider-preflight-1" },
+        "CanProceed": { "type": "boolean" },
+        "Model": { "type": ["string", "null"] },
+        "ModelStatus": { "enum": ["MODEL_SELECTION_DEFERRED", "AVAILABLE_IN_CATALOGUE", "NOT_IN_CATALOGUE"] },
+        "ProviderId": { "type": ["string", "null"] },
+        "Agent": { "type": ["string", "null"] },
+        "AgentStatus": { "enum": ["AGENT_SELECTION_DEFERRED", "AVAILABLE", "NOT_FOUND"] },
+        "AuthProviderStatus": { "enum": ["NOT_ASSESSED", "DIRECT_AUTH_PROVIDER_ENTRY", "NO_DIRECT_AUTH_PROVIDER_MATCH", "MODEL_PROVIDER_UNRESOLVED"] },
+        "AvailableModelCount": { "type": "integer", "minimum": 0 },
+        "AvailableAgentIds": { "type": "array", "items": { "type": "string" } },
+        "AuthProviderIds": { "type": "array", "items": { "type": "string" } },
+        "ProviderAcceptance": { "const": "NOT_TESTED" },
+        "GuardrailAcceptance": { "const": "NOT_TESTED" },
+        "CredentialValidity": { "const": "NOT_TESTED" },
+        "Blockers": { "type": "array", "items": { "type": "string" } },
+        "Warnings": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": true
+    },
+    "AuthInventory": { "type": "array", "items": { "type": "object", "required": ["ProviderId", "ProviderName", "ConnectionTypes", "EnvironmentVariableNames"], "properties": { "ProviderId": { "type": "string" }, "ProviderName": { "type": "string" }, "ConnectionTypes": { "type": "array", "items": { "type": "string" } }, "EnvironmentVariableNames": { "type": "array", "items": { "type": "string" } } }, "additionalProperties": false } },
+    "Checks": { "type": "object", "required": ["ModelCatalogue", "AgentCatalogue", "AuthInventory"], "additionalProperties": true }
+  },
+  "additionalProperties": true
+}

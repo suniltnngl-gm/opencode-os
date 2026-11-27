@@ -1,0 +1,14 @@
+{
+  "Schema": "opencode-session-coordinator-config-v023",
+  "MaxRetries": 3,
+  "BaseDelaySeconds": 2,
+  "MaxDelaySeconds": 300,
+  "JitterFraction": 0.2,
+  "WarmingEnabled": false,
+  "AutomaticFallbackEnabled": false,
+  "CooldownRegistryPath": "runs-v0.2.3/model-cooldowns.json",
+  "RequireRecheckAfterCooldown": true,
+  "PreserveOriginalSession": true,
+  "PreserveOriginalModelAssignment": true,
+  "AssumeProviderCacheRetention": false
+}

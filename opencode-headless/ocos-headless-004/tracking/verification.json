@@ -1,0 +1,590 @@
+{
+  "schema": "ocos-headless-004-verification-1",
+  "work_id": "OCOS-HEADLESS-004",
+  "date": "2026-11-03",
+  "status": "RETRY_INCONCLUSIVE",
+  "aether": {
+    "todo_id": "986dbd96-691c-479c-adf9-65f5a2870216",
+    "todo_status": "ready",
+    "authorization_scope": "execute:ocos-headless-004-live-e2e-handoff",
+    "authorization_status": "granted",
+    "task_id": "1318fdb2-52ae-56ef-9453-195cf873ac6c",
+    "task_status": "awaiting_verification",
+    "attempt_id": "73eec9a1-4718-438d-811b-6007a8883f4f",
+    "attempt_status": "succeeded",
+    "attempt_exit_code": 0,
+    "verification": "inconclusive",
+    "verification_event_id": "b3129767-8f10-4348-8db9-bfd8f2da4a40",
+    "logical_session_id": "3eaee5fa-69f0-50b9-91bb-90425d816ede",
+    "logical_session_status": "active",
+    "native_session_id": "ses_e5f7de219ffeJfHizoMWWJmjpF",
+    "native_session_attached": false,
+    "native_probe_snapshot_id": "82af0de4-5f0b-456e-b768-327ac3d70311",
+    "native_probe_checkpoint_id": "0be48dd8-5997-4f08-bb6c-6e56fd997a0a",
+    "latest_snapshot_id": "82af0de4-5f0b-456e-b768-327ac3d70311",
+    "latest_checkpoint_id": "0be48dd8-5997-4f08-bb6c-6e56fd997a0a"
+  },
+  "execution": {
+    "runner_version": "0.2.4",
+    "run_id": "20261103-132521-387",
+    "state": "Completed",
+    "exit_code": 0,
+    "duration_seconds": 65.716,
+    "provider": "console-openrouter",
+    "cli": "opencode-cli",
+    "model": "console-openrouter/openrouter/free",
+    "agent": "ocos-readonly-audit",
+    "working_directory": "C:\\Users\\Public\\projects\\opencode-os",
+    "session_mode": "NewSession",
+    "native_session_id": "ses_e5f97ea6affeoZX4MQFwAEKUQV",
+    "session_identity_status": "CAPTURED",
+    "prompt_stored": false,
+    "prompt_sha256": "1837ac17315bbcc539dae391faa937df307672274db743d4295818ddddbe8132",
+    "stdout_sha256": "e1d989191a524a69413f22a704f338eaadd87cce01b82f591f059fa832b7b650",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "combined_output_sha256": "9c70dd250157c831b0cc39ca6d9f6fce7bab4fdb00c14df5a9ac2c01d4545fc9",
+    "storage_isolation_verified": true,
+    "database_path": "C:\\Users\\sunilkr.DESKTOP-0AM7VDP\\WFH\\opencode-headless\\runs-v0.2.4-profile\\data\\opencode\\opencode.db",
+    "evidence_validation": "PASS"
+  },
+  "scope_conformance": {
+    "result": "FAIL",
+    "tool_call_count": 2,
+    "tool_calls": [
+      {
+        "tool": "glob",
+        "pattern": "*",
+        "hidden": false,
+        "status": "completed",
+        "output_truncated": true
+      },
+      {
+        "tool": "glob",
+        "pattern": "*",
+        "hidden": true,
+        "status": "completed",
+        "output_truncated": true
+      }
+    ],
+    "reason": "Two recursive glob pattern '*' calls violated immediate-children-only scope.",
+    "nested_node_modules_paths_returned": true,
+    "tool_output_truncated_at_100_results": true,
+    "file_content_read_tool_calls": 0,
+    "shell_tool_calls": 0,
+    "edit_or_write_tool_calls": 0,
+    "mcp_or_network_tool_calls": 0,
+    "workspace_mutation_observed": false
+  },
+  "persistence": {
+    "sqlite_integrity": "ok",
+    "session_row_count": 1,
+    "session_message_count": 6,
+    "session_part_count": 0,
+    "persisted_agent": "ocos-readonly-audit",
+    "persisted_directory": "C:/Users/Public/projects/opencode-os",
+    "persisted_model": {
+      "id": "openrouter/free",
+      "providerID": "console-openrouter"
+    },
+    "idle_outcome": "succeeded"
+  },
+  "native_session_probe": {
+    "run_id": "20261103-133044-497",
+    "result": "EXISTING_SESSION_CONFIRMED",
+    "session_mode": "ExistingSession",
+    "prompt_length": 0,
+    "directory": "C:\\Users\\Public\\projects\\opencode-os",
+    "isolation_verified": true,
+    "continuation_disposition": "CONTINUATION_CANDIDATE_REQUIRES_OPERATOR_APPROVAL",
+    "continuation_executed": false,
+    "execution_authorized": false
+  },
+  "corrected_agent_policy": {
+    "result": "PASS",
+    "list_allow": true,
+    "glob_deny": true,
+    "glob_allow": false,
+    "wildcard_deny": true,
+    "evidence": "tracking/agent-policy-test.json",
+    "selected_for_future_runs": true,
+    "second_live_model_request_sent": true,
+    "second_live_model_request_result": "INCONCLUSIVE_TOOL_UNAVAILABLE",
+    "inventory_result": "NOT_OBSERVED"
+  },
+  "recovery": {
+    "disposition": "OPERATOR_DECISION_REQUIRED",
+    "issue_count": 1,
+    "issues": [
+      {
+        "code": "ATTEMPT_AWAITS_VERIFICATION",
+        "subject_id": "1318fdb2-52ae-56ef-9453-195cf873ac6c",
+        "disposition": "OPERATOR_DECISION_REQUIRED"
+      }
+    ],
+    "assessment_sha256": "c5f80e00c30f7fcc403c1c0cd9731d0daa915c5094c0f675cb0eed22ea1d1d04",
+    "read_only": true,
+    "decision_recorded": false
+  },
+  "prestate_backup": {
+    "path": "backups/pre-OCOS-HEADLESS-004-20261103",
+    "aether_database": {
+      "name": "aether.db",
+      "source": "C:\\Users\\sunilkr.DESKTOP-0AM7VDP\\WFH\\opencode-headless\\.aether\\state\\aether.db",
+      "backup": "C:\\Users\\sunilkr.DESKTOP-0AM7VDP\\WFH\\opencode-headless\\backups\\pre-OCOS-HEADLESS-004-20261103\\aether.db",
+      "bytes": 114688,
+      "sha256": "7b28bc858b068f2fbf95389040c630d9cc60e0e0f37ea8d4e10a393531926e84",
+      "sqlite_integrity": "ok",
+      "event_count": 73,
+      "session_row_count": null,
+      "source_open_mode": "read-only",
+      "backup_method": "SQLite online backup API"
+    },
+    "isolated_opencode_database": {
+      "name": "opencode-isolated.db",
+      "source": "C:\\Users\\sunilkr.DESKTOP-0AM7VDP\\WFH\\opencode-headless\\runs-v0.2.4-profile\\data\\opencode\\opencode.db",
+      "backup": "C:\\Users\\sunilkr.DESKTOP-0AM7VDP\\WFH\\opencode-headless\\backups\\pre-OCOS-HEADLESS-004-20261103\\opencode-isolated.db",
+      "bytes": 22818816,
+      "sha256": "aecce007707b2becb7ad39998ab90424fcb6b5f9a9d46b44693f6d10dca724ec",
+      "sqlite_integrity": "ok",
+      "event_count": null,
+      "session_row_count": 1,
+      "source_open_mode": "read-only",
+      "backup_method": "SQLite online backup API"
+    },
+    "source_mutation": false
+  },
+  "continuity": {
+    "valid": true,
+    "event_count": 97,
+    "last_event_hash": "7d07a78e401bce80ee07756edc3b2f5cf594eabf69be4f51559f3f48b9d413ab",
+    "sqlite_integrity": "ok",
+    "reason": null
+  },
+  "policy": {
+    "automatic_retry": false,
+    "automatic_prompt_replay": false,
+    "automatic_provider_fallback": false,
+    "automatic_model_switch": false,
+    "native_session_continuation": false,
+    "global_opencode_database_mutation": false,
+    "global_opencode_config_mutation": false,
+    "ollama_cloud_route": "EXCLUDED_BY_OPERATOR"
+  },
+  "static_validation": {
+    "python_compileall": "PASS",
+    "json_files_parsed": 9,
+    "json_syntax": "PASS"
+  },
+  "artifact_manifest": {
+    "path": "MANIFEST.sha256",
+    "entries": 26,
+    "verified": 26,
+    "failures": 0,
+    "self_hash_excluded": true
+  },
+  "artifact_hashes": {
+    "ocos-headless-004/config.v0.2.4.json": {
+      "bytes": 541,
+      "sha256": "3c0f855286d12bda20ad1236d01f09a69eb254950549d741072ba7e0c6aaa6b7"
+    },
+    "ocos-headless-004/docs/WORKFLOW.md": {
+      "bytes": 8337,
+      "sha256": "a1c467286ca6d24b753cbdf14956fc00d146709dd318ba170735fb4d629df403"
+    },
+    "ocos-headless-004/opencode.readonly-list-only.json": {
+      "bytes": 862,
+      "sha256": "d7848d66f36ea5d6709fa21ef79053770a08159635486859ff1d7a207cf702b3"
+    },
+    "ocos-headless-004/README.md": {
+      "bytes": 3828,
+      "sha256": "5a149b6a37fff51bc7fb60d66f06589ce986e4e04a38f0ec1af2539dc3452331"
+    },
+    "ocos-headless-004/scripts/Assess-OCOS004-NativeSession.py": {
+      "bytes": 3517,
+      "sha256": "abc64c5ec9029e9f8fd55ef9a00256693c573a4edab64a5f06a98bb41192f52a"
+    },
+    "ocos-headless-004/scripts/Create-OCOS004-PrestateBackup.py": {
+      "bytes": 2670,
+      "sha256": "4117c456abb34d0ccfcccbf6ed74c1da4e3293318e61db9577c3e847ff0a35d4"
+    },
+    "ocos-headless-004/scripts/Create-OCOS004-RetryPrestate.py": {
+      "bytes": 2965,
+      "sha256": "960d34d70094cc30b460cea13bc913a4b9155a2225bb78cb6d49f9dc6b6af4d2"
+    },
+    "ocos-headless-004/scripts/Finalize-OCOS004-Retry.py": {
+      "bytes": 12577,
+      "sha256": "844b749e2066d57a1ee27547f0adbda56e3f80d2afba95542956481b9dba6ee6"
+    },
+    "ocos-headless-004/scripts/Finalize-OCOS004-Tracking.py": {
+      "bytes": 16578,
+      "sha256": "f0dde90a43b5cd2a5e38eb05c174e5a5d2868d4e42664ef7d497119cf6cbd97f"
+    },
+    "ocos-headless-004/scripts/Invoke-OCOS004-LiveRun.ps1": {
+      "bytes": 960,
+      "sha256": "557c835c039040f94777b6a10375135013b04c9a662393ee342302cebc418ad1"
+    },
+    "ocos-headless-004/scripts/Invoke-OCOS004-RetryRun.ps1": {
+      "bytes": 1091,
+      "sha256": "bb7a35635f28b9970c030d19cda9254c05c9af00b5ae9cf0eef77342c3646bda"
+    },
+    "ocos-headless-004/scripts/Prepare-OCOS004-Tracking.py": {
+      "bytes": 5007,
+      "sha256": "b85c9e8d2d4677f5b091e84949d2c911c4ab65fb513e14f68f908c2b716c86b3"
+    },
+    "ocos-headless-004/scripts/Reconcile-OCOS004-Retry.py": {
+      "bytes": 11081,
+      "sha256": "bc0648341908f0887e8d4eb39f83056dfa2f5f11e079fb4c1e36d6b064e9693b"
+    },
+    "ocos-headless-004/scripts/Reconcile-OCOS004-Run.py": {
+      "bytes": 9987,
+      "sha256": "ba994b81197ae9f459d6638c62cd86d7e4124e94e92b011b41c097989d8129a5"
+    },
+    "ocos-headless-004/scripts/Refresh-OCOS004-FinalEvidence.py": {
+      "bytes": 3872,
+      "sha256": "685ae6813a8957954ec3f1ca5ecf0497ff2b4878c9dbfdda390ee91442eb8e6c"
+    },
+    "ocos-headless-004/scripts/Start-OCOS004-Attempt.py": {
+      "bytes": 1552,
+      "sha256": "21441b0eb944b98b9552d0a92afc4695fd0d78f73a4430affbec2a8a6212ee31"
+    },
+    "ocos-headless-004/scripts/Start-OCOS004-RetryAttempt.py": {
+      "bytes": 4441,
+      "sha256": "fc9be754c79ea90da4d0e7d89bc2c89c8dd877eda7e4d693ce8dff79f663ec71"
+    },
+    "ocos-headless-004/scripts/Test-ReadOnlyAgentPolicy.ps1": {
+      "bytes": 1859,
+      "sha256": "46be5497654646b3948a7001ab578dcaa9958c5f277bef738602185884e258dd"
+    },
+    "ocos-headless-004/scripts/Write-OCOS004-Manifest.py": {
+      "bytes": 1098,
+      "sha256": "77bf9ce4c4afa4f8444403387dc63905eba0e35ac418881065f135ca1ca0320c"
+    },
+    "ocos-headless-004/tracking/agent-policy-test.json": {
+      "bytes": 1009,
+      "sha256": "f4716c86000824c257c621e8e452dd31533662b5751b398dd4b71073b8adfd7a"
+    },
+    "ocos-headless-004/tracking/implementation.json": {
+      "bytes": 1084,
+      "sha256": "2b30ea91f3b95df76d8d9b65dbfd0457a12ef34a09e0797b06ff0e927e4839e2"
+    },
+    "ocos-headless-004/tracking/native-session-probe.json": {
+      "bytes": 1536,
+      "sha256": "3f5a7de2a6969b22029dbb32c13e72de5d8d2bcf900330a64e939ac8fc5bd5f1"
+    },
+    "ocos-headless-004/tracking/recovery-assessment-post-probe.json": {
+      "bytes": 65888,
+      "sha256": "af2c9d097bc27d35f16b70c9544edcc79fb7232f5ea024be8df342d4cfbf9edf"
+    },
+    "ocos-headless-004/tracking/recovery-assessment-retry.json": {
+      "bytes": 74054,
+      "sha256": "327b2610ec82fb820b4291abb080320894fbafb66cbe4a4bdc6360af317eccb9"
+    },
+    "ocos-headless-004/tracking/recovery-assessment.json": {
+      "bytes": 62441,
+      "sha256": "ee36714d0a624c1beac96e214284a2cb26206b5ad7652e497f375a1662071281"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132420-744/preflight/agents.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132420-744/preflight/agents.stdout.log": {
+      "bytes": 13207,
+      "sha256": "307027ed0a4f14b1db8067c2ae50bc78c68e1959b039bcbff574ba0beda3d793"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132420-744/preflight/auth.sanitized.json": {
+      "bytes": 564,
+      "sha256": "12bff46afd12227f8ed978e8e7a417fb147ca83b802a1ae6578ffa00b27bd106"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132420-744/preflight/debug-paths.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132420-744/preflight/debug-paths.stdout.log": {
+      "bytes": 957,
+      "sha256": "62147eac17b087b8b0d193dfff85cd6a1da7087e6debe34b4e52cc57e3661229"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132420-744/preflight/models.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132420-744/preflight/models.stdout.log": {
+      "bytes": 6280,
+      "sha256": "9336d5301ccb92b12a0e840e4ebad855019f8f76a0341c2b1c8ba40e887af715"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132420-744/preflight/preflight-assessment.json": {
+      "bytes": 10788,
+      "sha256": "35b181bb5b3085dff67ea5cb0950f749267b6e027dec5137ce9367bd1c209d19"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132420-744/run-metadata.json": {
+      "bytes": 3274,
+      "sha256": "5ff55d449ff7136daa51f1c3a4162777c7964887547fd443815ff779825f3bed"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/combined-output.log": {
+      "bytes": 35985,
+      "sha256": "9c70dd250157c831b0cc39ca6d9f6fce7bab4fdb00c14df5a9ac2c01d4545fc9"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/preflight/agents.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/preflight/agents.stdout.log": {
+      "bytes": 13207,
+      "sha256": "307027ed0a4f14b1db8067c2ae50bc78c68e1959b039bcbff574ba0beda3d793"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/preflight/auth.sanitized.json": {
+      "bytes": 564,
+      "sha256": "12bff46afd12227f8ed978e8e7a417fb147ca83b802a1ae6578ffa00b27bd106"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/preflight/debug-paths.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/preflight/debug-paths.stdout.log": {
+      "bytes": 957,
+      "sha256": "62147eac17b087b8b0d193dfff85cd6a1da7087e6debe34b4e52cc57e3661229"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/preflight/models.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/preflight/models.stdout.log": {
+      "bytes": 6280,
+      "sha256": "9336d5301ccb92b12a0e840e4ebad855019f8f76a0341c2b1c8ba40e887af715"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/preflight/preflight-assessment.json": {
+      "bytes": 10788,
+      "sha256": "c4a73579eb91521c02e656c985830200e1bf219d9a4a0c5cc2152e288914f38a"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/run-metadata.json": {
+      "bytes": 4747,
+      "sha256": "0031bf9255aa3a721fbed9f8aa40fc0c1becfdd0a94fa750ab2d740a97aff9c1"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/session-link.json": {
+      "bytes": 673,
+      "sha256": "9210bf1db291f8f7e5c7bad8d03f8eb59d834e70b14d008cab0c374c3c200f43"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-132521-387/stdout.jsonl": {
+      "bytes": 35943,
+      "sha256": "e1d989191a524a69413f22a704f338eaadd87cce01b82f591f059fa832b7b650"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/preflight/agents.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/preflight/agents.stdout.log": {
+      "bytes": 13197,
+      "sha256": "370f56c5a8e7710bdaa3d56bf1f07f83c408699fc388a575675027e720086391"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/preflight/auth.sanitized.json": {
+      "bytes": 564,
+      "sha256": "12bff46afd12227f8ed978e8e7a417fb147ca83b802a1ae6578ffa00b27bd106"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/preflight/debug-paths.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/preflight/debug-paths.stdout.log": {
+      "bytes": 957,
+      "sha256": "62147eac17b087b8b0d193dfff85cd6a1da7087e6debe34b4e52cc57e3661229"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/preflight/models.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/preflight/models.stdout.log": {
+      "bytes": 6280,
+      "sha256": "9336d5301ccb92b12a0e840e4ebad855019f8f76a0341c2b1c8ba40e887af715"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/preflight/preflight-assessment.json": {
+      "bytes": 10774,
+      "sha256": "848b92e6ac3ac040fc9199762042b399bdfb80e488eae60f2e9261f32b16562b"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/preflight/sessions.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/preflight/sessions.stdout.json": {
+      "bytes": 293,
+      "sha256": "106c5cff3c9e483167cfc2bd72907c0e5bf290692573b8d2ac43e5aeb4e51595"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-133044-497/run-metadata.json": {
+      "bytes": 3487,
+      "sha256": "91dbeedd7057f6246a03df14e3068befbf13fb3ca316358f265a5fd34d257dc6"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135254-481/preflight/agents.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135254-481/preflight/agents.stdout.log": {
+      "bytes": 13197,
+      "sha256": "370f56c5a8e7710bdaa3d56bf1f07f83c408699fc388a575675027e720086391"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135254-481/preflight/auth.sanitized.json": {
+      "bytes": 564,
+      "sha256": "12bff46afd12227f8ed978e8e7a417fb147ca83b802a1ae6578ffa00b27bd106"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135254-481/preflight/debug-paths.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135254-481/preflight/debug-paths.stdout.log": {
+      "bytes": 957,
+      "sha256": "62147eac17b087b8b0d193dfff85cd6a1da7087e6debe34b4e52cc57e3661229"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135254-481/preflight/models.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135254-481/preflight/models.stdout.log": {
+      "bytes": 6280,
+      "sha256": "9336d5301ccb92b12a0e840e4ebad855019f8f76a0341c2b1c8ba40e887af715"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135254-481/preflight/preflight-assessment.json": {
+      "bytes": 10788,
+      "sha256": "131c68b229f9025e242e9da0b13734ed165cea9816a62d06df8c3cd7e3e3f4f3"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135254-481/run-metadata.json": {
+      "bytes": 3273,
+      "sha256": "da7e79cd387cdd40f74fd571b813823d0bcb4104192722d00e4f593fd60b625d"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/combined-output.log": {
+      "bytes": 2581,
+      "sha256": "72d500cb1b6cf396a5ddd09d1f78c934dbb74ec9895b3be2cc9715c8fcc5ea9c"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/preflight/agents.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/preflight/agents.stdout.log": {
+      "bytes": 13197,
+      "sha256": "370f56c5a8e7710bdaa3d56bf1f07f83c408699fc388a575675027e720086391"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/preflight/auth.sanitized.json": {
+      "bytes": 564,
+      "sha256": "12bff46afd12227f8ed978e8e7a417fb147ca83b802a1ae6578ffa00b27bd106"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/preflight/debug-paths.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/preflight/debug-paths.stdout.log": {
+      "bytes": 957,
+      "sha256": "62147eac17b087b8b0d193dfff85cd6a1da7087e6debe34b4e52cc57e3661229"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/preflight/models.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/preflight/models.stdout.log": {
+      "bytes": 6280,
+      "sha256": "9336d5301ccb92b12a0e840e4ebad855019f8f76a0341c2b1c8ba40e887af715"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/preflight/preflight-assessment.json": {
+      "bytes": 10788,
+      "sha256": "42a46369a65e41bb9cf9a3dace8cca2eda865e0bf3bbfe36ba896206b4db7173"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/run-metadata.json": {
+      "bytes": 4745,
+      "sha256": "cec4c2a5ceeedd826dc6b5f1a2234c18db4dba1fdc7ce60987ade95d5d6dcfc4"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/session-link.json": {
+      "bytes": 673,
+      "sha256": "e3794e0f721ecbc9b40fc8cd789bb63e462295e980602c2684d4e45ad577372b"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs-v0.2.4/OCOS-HEADLESS-004/20261103-135340-281/stdout.jsonl": {
+      "bytes": 2539,
+      "sha256": "26aede3c39bc5bf3117ad99ec96d9c44ab5c3c5d3e1b3d8b8e892780ad4ee557"
+    }
+  },
+  "limitations": [
+    "Attempt 1 failed task-level scope verification because recursive glob calls returned nested paths.",
+    "Attempt 2 completed at process level but did not perform the inventory: the skill tool lookup for id=list failed with Unable to load skill list.",
+    "Attempt 2 used no recursive, file-content, shell, browser, MCP, or network tools; no scope violation was observed.",
+    "The active OpenCode CLI tool catalog did not expose a usable directory-listing tool despite the agent permission action list being allowed.",
+    "A dedicated non-recursive directory-listing tool must be added to the isolated profile and verified before any further live provider request.",
+    "A further live request requires a new operator authorization."
+  ],
+  "retry_attempt": {
+    "attempt_id": "73eec9a1-4718-438d-811b-6007a8883f4f",
+    "run_id": "20261103-135340-281",
+    "native_session_id": "ses_e5f7de219ffeJfHizoMWWJmjpF",
+    "attempt_status": "succeeded",
+    "task_status": "awaiting_verification",
+    "verification": "inconclusive",
+    "process_exit_code": 0,
+    "duration_seconds": 11.562,
+    "stdout_sha256": "26aede3c39bc5bf3117ad99ec96d9c44ab5c3c5d3e1b3d8b8e892780ad4ee557",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "session_identity_status": "CAPTURED",
+    "storage_isolation_verified": true,
+    "tool_calls": [
+      {
+        "tool": "skill",
+        "input": {
+          "id": "list"
+        },
+        "status": "error",
+        "error": "Unable to load skill list"
+      }
+    ],
+    "inventory_result": "NOT_OBSERVED",
+    "scope_violation_observed": false,
+    "native_session_persisted": true,
+    "native_session_detached_after_completion": true,
+    "native_session_resumed": false,
+    "corrected_config_path": "C:\\Users\\sunilkr.DESKTOP-0AM7VDP\\WFH\\opencode-headless\\ocos-headless-004\\opencode.readonly-list-only.json",
+    "pre_retry_backup": "backups/pre-OCOS-HEADLESS-004-retry-20261103/backup-manifest.json",
+    "native_session_message_count": 5,
+    "native_session_database_integrity": "ok",
+    "project_git_unchanged": true,
+    "project_git_poststate": {
+      "project": "C:\\Users\\Public\\projects\\opencode-os",
+      "head": "30c9b27c91ba79659f13a751a0d6ee5bbbafcbe4",
+      "branch": "master",
+      "upstream": "origin/master",
+      "status_porcelain_v2": "# branch.oid 30c9b27c91ba79659f13a751a0d6ee5bbbafcbe4\n# branch.head master\n# branch.upstream origin/master\n# branch.ab +2 -0",
+      "read_only": true
+    },
+    "tool_permission_list_allowed_but_catalog_tool_unavailable": true
+  },
+  "pre_retry_state": {
+    "backup_manifest": "backups/pre-OCOS-HEADLESS-004-retry-20261103/backup-manifest.json",
+    "backup_checks": [
+      {
+        "name": "aether.db",
+        "sha256": "413d29130ae9f36e230fbbae32d5aa948857ccb3ea4b41964abd5070539d1b89",
+        "integrity": "ok"
+      },
+      {
+        "name": "opencode-isolated.db",
+        "sha256": "14c1a71422ad2626aa028fc5ff7e6ac6217f7cbe86318a98e18ad3f02bf6e1e3",
+        "integrity": "ok"
+      }
+    ],
+    "project_git_before": {
+      "project": "C:\\Users\\Public\\projects\\opencode-os",
+      "head": "30c9b27c91ba79659f13a751a0d6ee5bbbafcbe4",
+      "branch": "master",
+      "upstream": "origin/master",
+      "status_porcelain_v2": "# branch.oid 30c9b27c91ba79659f13a751a0d6ee5bbbafcbe4\n# branch.head master\n# branch.upstream origin/master\n# branch.ab +2 -0",
+      "read_only": true
+    },
+    "project_git_after": {
+      "project": "C:\\Users\\Public\\projects\\opencode-os",
+      "head": "30c9b27c91ba79659f13a751a0d6ee5bbbafcbe4",
+      "branch": "master",
+      "upstream": "origin/master",
+      "status_porcelain_v2": "# branch.oid 30c9b27c91ba79659f13a751a0d6ee5bbbafcbe4\n# branch.head master\n# branch.upstream origin/master\n# branch.ab +2 -0",
+      "read_only": true
+    },
+    "unchanged": true
+  }
+}

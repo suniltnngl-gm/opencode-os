@@ -1,0 +1,5 @@
+﻿compileall: PASS
+CLI help/command registration: PASS
+config and schema JSON syntax: PASS
+JSON Schema semantic validation: NOT_RUN (jsonschema package unavailable)
+AETHER Foundation full suite: NOT_RERUN (OCOS suite uses its public service APIs)

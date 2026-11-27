@@ -1,0 +1,10 @@
+{
+  "OpenCodeCommand": "opencode",
+  "WorkingDirectory": "..",
+  "OutputRoot": "runs-v0.2.1",
+  "ExecutionMode": "BackgroundService",
+  "Model": null,
+  "Agent": null,
+  "HardTimeoutSeconds": 90,
+  "CancellationGraceSeconds": 5
+}

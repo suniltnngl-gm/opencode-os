@@ -1,0 +1,11 @@
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+
+# Local run output and lock state
+runs/
+.opencode-headless.lock
+
+# Local safety copies and machine-specific live probes
+backups/
+tests/live-readonly-snapshot.json

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "description": "Ordered CLI/provider fallback chain. Keep credentials in each CLI's native authentication store, never here.",
+  "providers": [
+    {
+      "label": "Codex CLI sidecar",
+      "cli": "codex",
+      "command": "codex",
+      "model": null,
+      "agent": null,
+      "sandbox": "read-only",
+      "enabled": true
+    },
+    {
+      "label": "Optional additional OpenCode fallback",
+      "cli": "opencode",
+      "command": "opencode",
+      "model": "REPLACE_WITH_PROVIDER/MODEL",
+      "agent": "build",
+      "enabled": false
+    },
+    {
+      "label": "Agy CLI (Claude Sonnet 4.6)",
+      "cli": "agy",
+      "command": "agy",
+      "model": "claude-sonnet-4-6",
+      "agent": null,
+      "mode": "plan",
+      "sandbox": true,
+      "effort": "medium",
+      "enabled": false
+    },
+    {
+      "label": "Cline CLI (plan-only)",
+      "cli": "cline",
+      "command": "cline",
+      "model": null,
+      "provider": null,
+      "mode": "plan",
+      "auto_approve": false,
+      "enabled": false
+    },
+    {
+      "label": "GitHub Copilot CLI (interactive-only)",
+      "cli": "copilot",
+      "command": "copilot",
+      "model": null,
+      "enabled": false,
+      "reason": "Non-interactive print mode requires allow-all-tools; not permitted"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ocos.local/schemas/coordinator-run-record.schema.json",
+  "title": "OCOS AETHER Run Reconciliation Record",
+  "type": "object",
+  "required": [
+    "schema",
+    "disposition",
+    "execution_performed",
+    "run_id",
+    "task_id",
+    "attempt_id",
+    "logical_session_id",
+    "native_session_id",
+    "provider",
+    "cli",
+    "model",
+    "task_status",
+    "evidence"
+  ],
+  "properties": {
+    "schema": { "const": "ocos-session-coordinator-1" },
+    "disposition": { "const": "RUN_RECONCILED" },
+    "execution_performed": { "const": false },
+    "run_id": { "type": "string", "minLength": 1 },
+    "task_id": { "type": "string", "format": "uuid" },
+    "attempt_id": { "type": "string", "format": "uuid" },
+    "logical_session_id": { "type": "string", "format": "uuid" },
+    "native_session_id": { "type": "string", "pattern": "^ses_.+" },
+    "provider": { "type": "string", "minLength": 1 },
+    "cli": { "type": "string", "minLength": 1 },
+    "model": { "type": "string", "minLength": 1 },
+    "task_status": { "enum": ["blocked", "ready", "running", "awaiting_verification", "verified", "failed", "paused", "closed"] },
+    "evidence": {
+      "type": "object",
+      "required": ["metadata", "session_link", "stdout", "stderr", "stdout_sha256", "stderr_sha256"],
+      "properties": {
+        "metadata": { "type": "string" },
+        "session_link": { "type": "string" },
+        "stdout": { "type": "string" },
+        "stderr": { "type": "string" },
+        "stdout_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "stderr_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
